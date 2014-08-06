@@ -30,7 +30,8 @@ moment this was written it is `3.2.4`). The install location is
 and monodevelop can be started with
 `/opt/monodevelop/bin/monodevelop-launcher.sh/`
 
-For more information and package options see the [ermshiperete/monodevelop PPA][].
+For more information and package options see the [ermshiperete/monodevelop PPA][]
+which is used in this example.
 https://launchpad.net/~ermshiperete/+archive/monodevelop
 
 [released]: http://mono-project.com/Mono_Project_Roadmap
