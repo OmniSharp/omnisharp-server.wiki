@@ -21,7 +21,7 @@ To do this, follow [these steps][]:
 ```text
 sudo add-apt-repository ppa:ermshiperete/monodevelop
 sudo apt-get update
-sudo apt-get install monodevelop-current
+sudo apt-get install monodevelop-current mono-xbuild mono-complete
 ```
 
 This will install the newest monodevelop alongside mono 3.2.x (at the
